@@ -1,0 +1,23 @@
+1. Title: Restaurant waiting problem
+
+2. Source: Russell and Norvig, Artificial Intelligence: A Modern Approach,
+   4th edition, section 19.3 and figure 19.2 (3rd edition: section 18.3,
+   figure 18.3).
+
+3. Number of instances: 12
+
+4. Number of attributes: 10, plus the class
+
+5. Attributes, in the order of the columns of restaurant.csv:
+    1. Alternate:    whether there is a suitable other restaurant nearby (Yes, No)
+    2. Bar:          whether the restaurant has a bar to wait in (Yes, No)
+    3. Fri/Sat:      whether it is Friday or Saturday (Yes, No)
+    4. Hungry:       whether we are hungry right now (Yes, No)
+    5. Patrons:      how many people are in the restaurant (None, Some, Full)
+    6. Price:        the price range ($, $$, $$$)
+    7. Raining:      whether it is raining outside (Yes, No)
+    8. Reservation:  whether we made a reservation (Yes, No)
+    9. Type:         the kind of restaurant (French, Italian, Thai, Burger)
+   10. WaitEstimate: the wait estimated by the host, in minutes
+                     (0-10, 10-30, 30-60, >60)
+   11. Wait:         the class, whether we wait for a table (Yes, No)
