@@ -1,5 +1,6 @@
 # `aima-data`
-Data files to accompany the algorithms from Norvig And Russell's *Artificial Intelligence - A Modern Approach*.
+
+Data files for the algorithms of the book *[Artificial Intelligence: A Modern Approach](https://aima.cs.berkeley.edu)*.
 The idea is that the same data files can be used with any of the implementations: `aima-java`, `aima-python`, `aima-lisp`, or eventually `aima-javascript`.
 
 The data is divided into four types:
@@ -57,3 +58,7 @@ We'll list the source files for each of the four:
     zebra.cnf           The Zebra (Einstein) puzzle encoded in CNF (DIMACS-style header
                         with symbolic clauses), for SAT-based solving
 ```
+
+## Other aimacode projects
+
+[`aima-python`](https://github.com/aimacode/aima-python) · [`aima-java`](https://github.com/aimacode/aima-java) · [`aima-csharp`](https://github.com/aimacode/aima-csharp) · [`aima-scala`](https://github.com/aimacode/aima-scala) · [`aima-julia`](https://github.com/aimacode/aima-julia) · [`aima-lisp`](https://github.com/aimacode/aima-lisp) · [`aima-javascript`](https://github.com/aimacode/aima-javascript) · [`aima-pseudocode`](https://github.com/aimacode/aima-pseudocode) · [`aima-exercises`](https://github.com/aimacode/aima-exercises) · [`aima-glossary`](https://github.com/aimacode/aima-glossary)
