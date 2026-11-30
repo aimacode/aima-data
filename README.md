@@ -1,4 +1,4 @@
-# `aima-data`
+# aima-data [![license](https://img.shields.io/github/license/aimacode/aima-data)](LICENSE.md)
 
 Data files for the algorithms of the book *[Artificial Intelligence: A Modern Approach](https://aima.cs.berkeley.edu)*.
 The idea is that the same data files can be used with any of the implementations: `aima-java`, `aima-python`, `aima-lisp`, or eventually `aima-javascript`.
