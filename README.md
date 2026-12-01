@@ -61,7 +61,7 @@ We'll list the source files for each of the four:
 
 ## Authors
 
-In order of the lines they wrote in the current files: Tamer Tas, Lucas Moura, Anthony Marakis, SnShine; see also [all the contributors](https://github.com/aimacode/aima-data/graphs/contributors).
+In order of the lines they wrote in the current files: [Tamer Tas](https://github.com/tmrts), [Lucas Moura](https://github.com/lucasmoura), [Anthony Marakis](https://github.com/antmarakis), [SnShine](https://github.com/SnShine); see also [all the contributors](https://github.com/aimacode/aima-data/graphs/contributors).
 
 ## Other aimacode projects
 
