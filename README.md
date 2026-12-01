@@ -59,6 +59,10 @@ We'll list the source files for each of the four:
                         with symbolic clauses), for SAT-based solving
 ```
 
+## Authors
+
+In order of the lines they wrote in the current files: Tamer Tas, Lucas Moura, Anthony Marakis, SnShine; see also [all the contributors](https://github.com/aimacode/aima-data/graphs/contributors).
+
 ## Other aimacode projects
 
 [`aima-python`](https://github.com/aimacode/aima-python) · [`aima-java`](https://github.com/aimacode/aima-java) · [`aima-csharp`](https://github.com/aimacode/aima-csharp) · [`aima-scala`](https://github.com/aimacode/aima-scala) · [`aima-julia`](https://github.com/aimacode/aima-julia) · [`aima-lisp`](https://github.com/aimacode/aima-lisp) · [`aima-javascript`](https://github.com/aimacode/aima-javascript) · [`aima-pseudocode`](https://github.com/aimacode/aima-pseudocode) · [`aima-exercises`](https://github.com/aimacode/aima-exercises) · [`aima-glossary`](https://github.com/aimacode/aima-glossary)
