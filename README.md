@@ -3,14 +3,15 @@
 Data files for the algorithms of the book *[Artificial Intelligence: A Modern Approach](https://aima.cs.berkeley.edu)*.
 The idea is that the same data files can be used with any of the implementations: `aima-java`, `aima-python`, `aima-lisp`, or eventually `aima-javascript`.
 
-The data is divided into four types:
+The data is divided into five types:
 
 1. Range data for Robot Localization
 2. Machine Learning data sets
 3. English text
 4. Logic problems
+5. OpenStreetMap maps
 
-We'll list the source files for each of the four:
+We'll list the source files for each of the five:
 
 ## Range data for Robot Localization
 ```text
@@ -57,6 +58,15 @@ We'll list the source files for each of the four:
 ```text
     zebra.cnf           The Zebra (Einstein) puzzle encoded in CNF (DIMACS-style header
                         with symbolic clauses), for SAT-based solving
+```
+
+## OpenStreetMap maps
+The example maps of the `aimax-osm` project of `aima-java`, read with its `Bz2OsmReader` (they were the release `aimax-osm-v3` of `aima-java`):
+```text
+    osm/berlin.osm.bz2         Berlin
+    osm/romania.osm.bz2        Romania
+    osm/ulm.osm.bz2            Ulm
+    osm/venezia.osm.bz2        Venice
 ```
 
 ## Authors
