@@ -86,6 +86,8 @@ A new data file goes in the folder of its type, with a line in the lists above (
 
 In order of the lines they wrote in the current files: [Tamer Tas](https://github.com/tmrts), [Donato Meoli](https://github.com/dmeoli), [Antonis Maronikolakis](https://github.com/antmarakis), [Surya Teja Cheedella](https://github.com/SnShine); see also [all the contributors](https://github.com/aimacode/aima-data/graphs/contributors).
 
+I also thank, for their earlier contributions, [Lucas Moura](https://github.com/lucasmoura).
+
 ## Other aimacode projects
 
 [`aima-python`](https://github.com/aimacode/aima-python) · [`aima-java`](https://github.com/aimacode/aima-java) · [`aima-csharp`](https://github.com/aimacode/aima-csharp) · [`aima-scala`](https://github.com/aimacode/aima-scala) · [`aima-julia`](https://github.com/aimacode/aima-julia) · [`aima-lisp`](https://github.com/aimacode/aima-lisp) · [`aima-javascript`](https://github.com/aimacode/aima-javascript) · [`aima-pseudocode`](https://github.com/aimacode/aima-pseudocode) · [`aima-exercises`](https://github.com/aimacode/aima-exercises) · [`aima-glossary`](https://github.com/aimacode/aima-glossary)
